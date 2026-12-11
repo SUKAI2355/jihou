@@ -4,6 +4,7 @@ import com.jihoumod.Jihou;
 import com.jihoumod.JihouRuntime;
 import com.jihoumod.config.ConfigException;
 import com.mojang.brigadier.CommandDispatcher;
+import net.minecraft.commands.CommandPermissionLevels;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
@@ -14,7 +15,7 @@ public final class JihouCommand {
     private JihouCommand() {}
     public static void register(CommandDispatcher<CommandSourceStack> dispatcher, Supplier<JihouRuntime> runtime) {
         dispatcher.register(Commands.literal("jihou")
-                .requires(Commands.hasPermission(Commands.LEVEL_MODERATORS))
+                .requires(Commands.hasPermission(CommandPermissionLevels.LEVEL_MODERATORS))
                 .then(Commands.literal("reload").executes(context -> {
                     JihouRuntime active = runtime.get();
                     if (active == null) {
