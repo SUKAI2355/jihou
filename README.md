@@ -1,13 +1,14 @@
-# Jihou 0.0.1-beta
+# Jihou 0.0.2-beta
 
 曜日と実時刻を使い、オンラインプレイヤー全員へ通知するDedicated Server専用Fabric Modです。
-Minecraft 26.4 / Fabric Loader 0.20.1以上 / Fabric API 0.169.3+26.4 / Java 25。
+Minecraft Java Edition 26.4.1 と 26.4 に同じJARで対応します。Fabric Loader 0.20.1以上と Java 25 が必要です。
+Fabric API はサーバーのバージョンに合わせてください。動作確認済みの組み合わせは 26.4.1 で `0.169.3+26.4.1`、26.4 で `0.169.3+26.4` です。
 packageは `com.jihoumod`、mod IDと既存Gradleプロジェクト名は `jihou` です。
 クライアントへのMod導入は不要です。ライセンスはMPL-2.0です。
 
 ## 導入・設定
 
-1. `gradlew.bat build` で作成する `build/libs/jihou-0.0.1-beta.jar` とFabric APIをサーバーの `mods/` に入れます。
+1. `gradlew.bat build` で作成する `build/libs/jihou-0.0.2-beta.jar` とFabric APIをサーバーの `mods/` に入れます。
 2. 起動するとサーバーディレクトリの `config/jihou.conf` にUTF-8のサンプルを生成します。既存ファイルは上書きしません。
 3. 設定を編集し、OPから `/jihou reload` を実行します。コンソールでは `jihou reload` です。OPレベル1以上が実行可能です。
 
